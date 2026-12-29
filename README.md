@@ -64,5 +64,128 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-YouTube Video Transcript is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://youtubevideotranscript.io/
+YouTube Video Transcript provides a web service and API to bulk download YouTube video transcripts, comments, and video details. Users can search for videos, collect captions from individual videos, playlists, or entire channels, and export results in multiple formats such as TXT, SRT, JSON, CSV, Markdown, or DOCX via the API. The platform offers a free tier with limited credits and paid plans for higher volume, and integrates with MCP for AI chat clients. It aims to simplify large‑scale YouTube data collection for research, content analysis, and workflow automation.
+
+**Areas:** transcripts · comments · youtube · bulk downloader · api
+
+## YouTube Video Transcript on APIs.io
+
+Everything profiled for YouTube Video Transcript is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/youtubevideotranscript-io/](https://apis.io/providers/youtubevideotranscript-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [YouTube Video Transcript API](https://apis.io/apis/youtubevideotranscript-io/youtube-video-transcript-api/) — Provides endpoints for transcript, comments, and video details retrieval.
+- [YouTube Video Transcript API](https://apis.io/apis/youtubevideotranscript-io/youtubevideotranscript-io-api/) — YouTube Video Transcript API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-29); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiV1ChannelSearchResponse](https://apis.io/schemas/youtubevideotranscript-io/youtubevideotranscript-io-get-api-v1-channel-search-response/)
+- [GetApiV1JobsIdResponse](https://apis.io/schemas/youtubevideotranscript-io/youtubevideotranscript-io-get-api-v1-jobs-id-response/)
+- [GetApiV1JobsResponse](https://apis.io/schemas/youtubevideotranscript-io/youtubevideotranscript-io-get-api-v1-jobs-response/)
+- [GetApiV1SearchResponse](https://apis.io/schemas/youtubevideotranscript-io/youtubevideotranscript-io-get-api-v1-search-response/)
+- [GetApiV1UsageResponse](https://apis.io/schemas/youtubevideotranscript-io/youtubevideotranscript-io-get-api-v1-usage-response/)
+- [GetJobsIdResponse](https://apis.io/schemas/youtubevideotranscript-io/youtubevideotranscript-io-get-jobs-id-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Youtubevideotranscript Io Context](https://apis.io/jsonld/youtubevideotranscript-io/youtubevideotranscript-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [YouTube Video Transcript API Rules](https://apis.io/rules/youtubevideotranscript-io/youtubevideotranscript-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [YouTube Video Transcript Authentication](https://apis.io/security/youtubevideotranscript-io/youtubevideotranscript-io-authentication/)
+- [YouTube Video Transcript Domain Security](https://apis.io/security/youtubevideotranscript-io/youtubevideotranscript-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [YouTube Video Transcript Plans Pricing](https://apis.io/plans/youtubevideotranscript-io/youtubevideotranscript-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://youtubevideotranscript.io/)
+- [Documentation](https://youtubevideotranscript.io/docs)
+- [Getting started](https://youtubevideotranscript.io/docs/mcp/claude)
+- [Pricing](https://youtubevideotranscript.io/pricing)
+- [Changelog](https://youtubevideotranscript.io/docs/changelog)
+- [Blog](https://youtubevideotranscript.io/blog)
+- [Terms of service](https://youtubevideotranscript.io/terms)
+- [Privacy policy](https://youtubevideotranscript.io/privacy)
+
+## API Evangelist rating
+
+**Kin Score 50.7** — developing · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 48.5 |
+
+**Agent readiness 36.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | derived (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/youtubevideotranscript-io/](https://apis.io/providers/youtubevideotranscript-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for YouTube Video Transcript: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/youtubevideotranscript-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
